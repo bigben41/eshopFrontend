@@ -1,0 +1,58 @@
+[
+  {
+    "pid": 1,
+    "name": "黑魔導",
+    "price": 50.00,
+    "image_url": "https://salix5.github.io/query-data/pics/46986414.jpg",
+    "has_stock": true
+  },
+  {
+    "pid": 2,
+    "name": "E-Hero 新宇俠",
+    "price": 20.00,
+    "image_url": "https://salix5.github.io/query-data/pics/89943723.jpg",
+    "has_stock": true
+  },
+  {
+    "pid": 3,
+    "name": "星塵龍",
+    "price": 40.00,
+    "image_url": "https://salix5.github.io/query-data/pics/44508094.jpg",
+    "has_stock": true
+  },
+  {
+    "pid": 4,
+    "name": "No.39 希望皇霍普",
+    "price": 30.00,
+    "image_url": "https://salix5.github.io/query-data/pics/84013237.jpg",
+    "has_stock": true
+  },
+  {
+    "pid": 5,
+    "name": "異色眼靈擺龍",
+    "price": 20.00,
+    "image_url": "https://salix5.github.io/query-data/pics/16178681.jpg",
+    "has_stock": true
+  },
+  {
+    "pid": 6,
+    "name": "防火牆龍",
+    "price": 30.00,
+    "image_url": "https://salix5.github.io/query-data/pics/5043010.jpg",
+    "has_stock": true
+  },
+  {
+    "pid": 7,
+    "name": "青眼白龍",
+    "price": 50.00,
+    "image_url": "https://salix5.github.io/query-data/pics/89631139.jpg",
+    "has_stock": true
+  },
+  {
+    "pid": 8,
+    "name": "真紅眼黑龍",
+    "price": 50.00,
+    "image_url": "https://salix5.github.io/query-data/pics/74677422.jpg",
+    "has_stock": true
+  }
+]
